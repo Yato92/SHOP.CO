@@ -1,0 +1,26 @@
+/* BASE */
+@import "./base/vars.css";
+@import "./base/normalize.css";
+@import "./base/fonts.css";
+@import "./base/globals.css";
+
+/* BLOCKS */
+
+@import "./blocks/header.css";
+@import "./blocks/aside-promo.css";
+@import "./blocks/menu.css";
+@import "./blocks/burger.css";
+@import "./blocks/hero.css";
+@import "./blocks/button.css";
+@import "./blocks/aside-logos.css";
+@import "./blocks/new-collections.css";
+@import "./blocks/card.css";
+@import "./blocks/button-white.css";
+@import "./blocks/best-sellers.css";
+@import "./blocks/own-style.css";
+@import "./blocks/reviews.css";
+@import "./blocks/subscription.css";
+@import "./blocks/footer.css";
+@import "./blocks/registration-form.css";
+@import "./blocks/basket.css";
+@import "./blocks/menu-hidden.css";
